@@ -31,4 +31,4 @@ Example:
 ```
 ~~~
 
-All possible admonitions are listed at: TODO
+[List of possible admonitions](https://f5-rtd-howto.readthedocs.io/en/dev/resources/resources_rtd-admonitions.html).
