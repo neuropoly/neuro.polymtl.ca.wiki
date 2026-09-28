@@ -7,6 +7,10 @@ Welcome to the neuro.polymtl.ca wiki!
 git clone https://github.com/neuropoly/neuro.polymtl.ca.git
 cd neuro.polymtl.ca
 
+# Create and activate a virtual environment with conda (Python version used by the CI)
+conda create -n neuro-website python=3.10 -y
+conda activate neuro-website
+
 # Install requirements
 pip install '.[sphinx]'
 
